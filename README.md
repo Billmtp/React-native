@@ -6,6 +6,7 @@
 * **Trường:** Trường Cao đẳng Kỹ thuật Công nghệ Nha Trang
 
 ## 📂 Danh sách bài tập
+* **[Bài 01 — Bài tập thực hành 01 (`Bai01_TH01`)](./Bai01/Bai01_TH01/)**
 * **[Bài 01 — Thiết kế ứng dụng cá nhân (`MyApp_V1`)](./Bai01/MyApp_V1/)**
 * **[Bài 02 — Xây dựng giao diện ứng dụng với React Native](./Bai02/)**
   * **[Bt01](./Bai02/Bt01/):** Bài tập 1: Thiết kế giao diện (`MyApp_V2`)
