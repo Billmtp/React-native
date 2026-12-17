@@ -13,3 +13,8 @@
   * **[Bt03](./Bai02/Bt03/):** Bài tập 3. Thiết kế danh sách sản phẩm có thể tái sử dụng (`ProductApp`)
   * **[Bt04](./Bai02/Bt04/):** Bài tập 4. Xây dựng ứng dụng nhiều màn hình (`MultiScreenApp`)
   * **[Bt05](./Bai02/Bt05/):** Bài tập 5. Thiết kế giao diện có hiệu ứng động (`AnimateApp`)
+  * **[Bt06](./Bai02/Bt06/):** Bài tập 6. Ứng dụng quản lý thời khóa biểu cá nhân (`ScheduleApp`)
+  * **[Bt07](./Bai02/Bt07/):** Bài tập 7. Ứng dụng đặt lịch dịch vụ (`BookingApp`)
+  * **[Bt08](./Bai02/Bt08/):** Bài tập 8. Ứng dụng khám phá địa điểm du lịch (`TravellingApp`)
+  * **[Bt09](./Bai02/Bt09/):** Bài tập 9. Ứng dụng Flashcard học từ vựng (`FlashCardApp`)
+  * **[Bt10](./Bai02/Bt10/):** Bài tập 10. Ứng dụng giỏ hàng mini với Redux (`ShoppingApp`)
